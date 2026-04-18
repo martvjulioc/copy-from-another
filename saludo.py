@@ -1,3 +1,3 @@
 print("Hola, ¿cómo están?")
 
-print("Muy bien, ¿y vos?")
+print("Excelente, ¿y vos?")
